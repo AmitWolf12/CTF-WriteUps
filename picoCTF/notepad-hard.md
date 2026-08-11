@@ -110,7 +110,9 @@ first we need to overcome the rgx, so instead of '\' we can use '/' and instead 
 <img width="963" height="121" alt="image" src="https://github.com/user-attachments/assets/8ec55de8-c3ec-4b55-958b-eb2f50d15cea" />
 
 
-
+```
+..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\app\templates\errors\testt{7*7}
+```
 
 
 

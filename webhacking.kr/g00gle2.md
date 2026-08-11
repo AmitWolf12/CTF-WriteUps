@@ -36,11 +36,17 @@ Turns out that IMPORTRAGNE takes value from another form and loads it into this-
 So I cant do anything with code.
 
 
-# Problem - why is the given sheet not running the code that is in the form
+# Problem - the code is running, but the REPT('?',19,-6) is ruining the result
+So I found the place where FLAG{????????????????????} is placed, and found a value 'isEditable:false' so I turned to true 
+enabling me to edit the form 
+<img width="977" height="128" alt="image" src="https://github.com/user-attachments/assets/dc44db6f-f1d1-47b6-bd9b-9ffdc3d94536" />
+
+
+<img width="1267" height="645" alt="image" src="https://github.com/user-attachments/assets/6b51d45d-8129-4c1c-ad37-935cfa86314b" />
 
 
 
-
+# Intuation - we need to play with the code of that container inorder to load the right flag.
 
 
 

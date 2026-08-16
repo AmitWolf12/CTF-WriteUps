@@ -58,5 +58,12 @@ Thats why there were no sqli
 We found a target finally 
 
 
+So now we know that the flag is inside a README.md file, inside the {user}.git repo, 
+So we need to get access to that repo, But when we do 'clone' we get: 
+
+<img width="1419" height="228" alt="image" src="https://github.com/user-attachments/assets/393b2a53-15f9-46eb-a080-0eb7be2849e9" />
+
+So we may need a webhook to provide us that data.
+
 
 

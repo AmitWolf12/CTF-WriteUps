@@ -21,3 +21,14 @@ after Creating my own repo I got to:
 I can see two things: 
 * we have a repo link, so maybe we can get into others without authentication ```http://Amit@wily-courier.picoctf.net:64340/Amit/amit.git```
 * we can create a webhook (still dont know what it means, so we will find out our selfs) 
+
+
+## Step 2 - create another user
+I created another user and after inorder to try to get access to the first users repo that I created, didnt work.
+But I found out that:
+<img width="814" height="470" alt="image" src="https://github.com/user-attachments/assets/f77569b5-9c7e-40d2-a8cc-409afa651e80" />
+
+I can clone the repo and edit it, maybe there is a code injcetion becuse our repo is saved on the servers cloud.
+
+
+

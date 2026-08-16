@@ -63,7 +63,19 @@ So we need to get access to that repo, But when we do 'clone' we get:
 
 <img width="1419" height="228" alt="image" src="https://github.com/user-attachments/assets/393b2a53-15f9-46eb-a080-0eb7be2849e9" />
 
-So we may need a webhook to provide us that data.
+So we may need a webhook to provide us that data, or try to gain the access to get acess to the repo.
+
+# Step 5 - view the webhook conditions
+
+* webhook must be port 80 and none localhost(127.0.0.1)
+
+
+
+  After looking more into it even if we upload our own webhook we dont really know what to do with it.
+
+
+  # Step 6 - wireshark
+  
 
 
 

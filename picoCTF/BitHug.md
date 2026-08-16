@@ -32,3 +32,31 @@ I can clone the repo and edit it, maybe there is a code injcetion becuse our rep
 
 
 
+
+
+
+## Step 3 - understand what is a webhook 
+<img width="796" height="198" alt="image" src="https://github.com/user-attachments/assets/3c6a622c-e394-48c1-877d-fbd00c67af99" />
+
+
+
+## Step 4 - explore given files
+
+<img width="796" height="198" alt="image" src="https://github.com/user-attachments/assets/9f7dbc12-fc02-467f-bf33-5ec10bb18f65" />
+
+Now we know that there is a kind of 'admin' account. Looking for signs of the flag 
+
+<img width="1520" height="171" alt="image" src="https://github.com/user-attachments/assets/ad268ce5-13b8-4c23-9f32-c8d4837a67e6" />
+Thats why there were no sqli
+
+
+## Yahooo
+
+<img width="961" height="610" alt="image" src="https://github.com/user-attachments/assets/09a0174f-7436-4add-be34-d0aeafe7d1b1" />
+
+
+We found a target finally 
+
+
+
+

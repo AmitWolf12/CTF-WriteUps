@@ -1,0 +1,23 @@
+# BitHug
+
+First we are given:
+<img width="1325" height="131" alt="image" src="https://github.com/user-attachments/assets/df84cc96-f691-40aa-8629-c6d034bdc45f" />
+
+
+
+
+## Step 1 - explore the actual app
+<img width="722" height="516" alt="image" src="https://github.com/user-attachments/assets/61125369-da80-49a5-ab13-68d2b0c8f2ca" />
+
+whenever you see a login page like this one^^^^^ we need to try sql injection (maybe even explore with sqlmap)
+<img width="722" height="516" alt="image" src="https://github.com/user-attachments/assets/6c6ec792-0e04-416b-b63b-f773b1daf2f2" />
+
+error: Bad username or password
+
+
+after Creating my own repo I got to: 
+<img width="813" height="919" alt="image" src="https://github.com/user-attachments/assets/2966f09d-06e6-4aa4-b003-290345c435f1" />
+
+I can see two things: 
+* we have a repo link, so maybe we can get into others without authentication ```http://Amit@wily-courier.picoctf.net:64340/Amit/amit.git```
+* we can create a webhook (still dont know what it means, so we will find out our selfs) 

@@ -4,7 +4,6 @@
 
 
 
-
 ###Intuation: page source
 First I check the page source: 
 
@@ -20,9 +19,13 @@ so we go /mail.log
 <img width="902" height="988" alt="image" src="https://github.com/user-attachments/assets/e5d1be79-1261-4e5f-9fc9-d635389766e2" />
 
 
-After reading mail.log I understood that inorder to login as admin we must delete the current table, and then the given credentials
+After reading mail.log I understood that in order to login as admin we must delete the current table, and then the given credentials
 will be valid to use 
 
+```
+mail: superadmin@injectics.thm
+password: superSecurePasswd101
+```
 But it wont hurt to test the given credentials: They didnt work!
 
 # Step 1: gobuster 
@@ -113,6 +116,56 @@ and according to img2 we cant edit the table, so maybe the 'users' table and 'le
 
 1) Test the edit fields
 
+# 1) SSTI
+<img width="1858" height="631" alt="image" src="https://github.com/user-attachments/assets/f93bf03c-4b31-454b-973d-a528bb264d8e" />
+<img width="1542" height="613" alt="image" src="https://github.com/user-attachments/assets/47b48981-9170-4f3a-a8ec-5438a5b9328d" />
+...
 
+I check every field, SSTI dosnt apear to work, probably there is a filter on {{}}.
+
+# 2) XSS
+payload: ```<script>alert("Hey")</script>```
+response:
+<img width="1298" height="528" alt="image" src="https://github.com/user-attachments/assets/1a4800be-069b-4c93-938c-c529ead9000f" />
+interesting 
+
+# 3) Page source
+The values that we enter are sent to here:
+<img width="696" height="330" alt="image" src="https://github.com/user-attachments/assets/4d3c3900-38e5-4337-a162-08d4701066f3" />
+
+So maybe to bypass filters we can send the data directrtly to the fields...
+<img width="850" height="133" alt="image" src="https://github.com/user-attachments/assets/5696894e-b3eb-435a-b7ca-abc3b4838942" />
+Tried editing the field, but ```"required hey"``` was just inserted  
+Conclusion: XSS dosnt work
+
+
+# 3) sqli
+<img width="1333" height="674" alt="image" src="https://github.com/user-attachments/assets/ee89e5a6-2564-4ce3-91c7-4a5a1d4053f1" />
+So we need to user ``` DROP users ```
+Lets try the only fields we have...
+<img width="1333" height="674" alt="image" src="https://github.com/user-attachments/assets/ab3b043d-501c-4f47-a909-a9a43b8efc89" />
+I pressed update, took me back to the home-page
+
+I tried this: 
+<img width="1333" height="674" alt="image" src="https://github.com/user-attachments/assets/5b5b9d52-3642-40cc-8e5a-8e2182a26ad8" />
+
+And then I got: 
+<img width="885" height="53" alt="image" src="https://github.com/user-attachments/assets/2ca4c026-6aab-44b3-a458-af3be52296e1" />
+meaning we got in!
+Payload used: 
+```
+1; DROP TABLE users -- -
+```
+* Note:
+<img width="1087" height="308" alt="image" src="https://github.com/user-attachments/assets/c55262ed-0c61-43f0-9114-d5ccac38372b" />
+
+
+
+# 4) log in with the data from mail.log 
+<img width="1732" height="409" alt="image" src="https://github.com/user-attachments/assets/bc4a30bb-47bf-40aa-811d-0669252851ee" />
+flag: ```THM{INJECTICS_ADMIN_PANEL_007}```
+
+
+# 4) explore ./flags
 
 

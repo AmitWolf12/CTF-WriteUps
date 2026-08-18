@@ -85,4 +85,34 @@ Found the vunrability:
 The vurnrablity is times based: 
 ```Payload: username=test' RLIKE SLEEP(5)-- loQg&password=test&function=login```
 
+Executing:
+<img width="1569" height="506" alt="image" src="https://github.com/user-attachments/assets/1f56d989-2516-4ffd-91b7-ac613bd7f7c3" />
+
+Response: 
+```
+{"status":"success","message":"Login successful","is_admin":"true","first_name":"dev","last_name":"dev","redirect_link":"dashboard.php?isadmin=false"}
+```
+
+<img width="1846" height="766" alt="image" src="https://github.com/user-attachments/assets/7cee8169-2f93-4f03-91e5-24fdf41d82ba" />
+
+
+
+We are in!!!
+
+
+# Step 2: delete 'users' table - name was given in the mail.log
+img 1
+<img width="1855" height="637" alt="image" src="https://github.com/user-attachments/assets/888224d9-80ca-4261-8e79-0492210781f9" />
+
+img 2
+<img width="1855" height="637" alt="image" src="https://github.com/user-attachments/assets/d83d56c6-9510-43ca-b097-0750f62a8da1" />
+
+## Intuation: 
+According to img1 we can see that there is a table called leadeboard that contains all these diffrent scores
+and according to img2 we cant edit the table, so maybe the 'users' table and 'leaderboard' table are on the same db, that way we can delete the 'users' through simple SQLI.
+
+1) Test the edit fields
+
+
+
 

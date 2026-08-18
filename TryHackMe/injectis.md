@@ -204,4 +204,34 @@ we have the URL : ``` ```
 so I tried injecting diffrent values with the {{7*7}} payload and in the end found out that I can get the payload to work on the rank field
 <img width="1837" height="610" alt="image" src="https://github.com/user-attachments/assets/bdba993b-9abd-4f44-8444-6f25b52c3971" />
 
+And of course I tested that it actually worked,
+When I entered {{7*7}} I got the error: 
+<img width="717" height="263" alt="image" src="https://github.com/user-attachments/assets/7081126b-582c-4e34-919e-b96573bca453" />
+
+
+
+Now lets enter a payload that will get is the files that are in ./flags
+
+Ok so SSTI URL didnt work, Because all our injections are going to the DB.
+I found more fields after some exploring:
+<img width="717" height="263" alt="image" src="https://github.com/user-attachments/assets/36d16dc0-ef64-4041-8277-47170e7d1dd4" />
+
+
+Now we repeat everything we did to the 'edit' options, just to the 'update profile' option
+
+
+# 8) SSTI - RCE
+Because we are trying to get root access then we almost always are talking about RCE + SSTI
+
+So lets try:
+<img width="717" height="263" alt="image" src="https://github.com/user-attachments/assets/3b824344-b45c-4a9b-bd94-28a89de5eb57" />
+
+check if something happened:
+<img width="717" height="263" alt="image" src="https://github.com/user-attachments/assets/5eabcb90-d1c9-4408-a699-f4b63e7d028e" />
+
+Boom we found it!
+
+Now we need a RCE payload:
+
+
 

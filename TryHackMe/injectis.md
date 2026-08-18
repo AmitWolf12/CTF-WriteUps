@@ -166,6 +166,42 @@ Payload used:
 flag: ```THM{INJECTICS_ADMIN_PANEL_007}```
 
 
-# 4) explore ./flags
+Now we need to get into the ./flags folder, But we dont have permissions,
+And because we are the admins we are supposed to have the highest permissions, But because we see se dont we need to get OS level access somehow 
+
+# Path traversall 
+payload: ```http://10.114.175.92/dashboard.php/../../../flags```
+response: ```You don't have permission to access this resource.```
+No good, another way to get root access is XSS or SSTI or SSH 
+
+# 5) SSH 
+payload: ```ssh admin@10.114.175.92```
+response:
+```
+The authenticity of host '10.114.175.92 (10.114.175.92)' can't be established.
+ED25519 key fingerprint is SHA256:9HnTHgWMEw+7xqOQPwdvVoK8qY3+SonL2TFoNvFI1QE.
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? 
+```
+
+
+# 6) XSS
+payload: ```<script>alert("Hey")</script>```
+response:
+<img width="1837" height="610" alt="image" src="https://github.com/user-attachments/assets/9765dce6-e48d-4d18-b6fb-3503adc53785" />
+
+
+# 7) SSTI 
+payload: ```{{7*7}}```
+response:
+and the same thing to all the fields, I also tried to change the data in the html(didnt work), and it wouldnt work anyway because we are trying to get OS level through a DB, dont think you can even do that... 
+<img width="1837" height="610" alt="image" src="https://github.com/user-attachments/assets/ce59a0b2-3a09-4b9c-b0e3-df7a9a292667" />
+
+
+
+# 8) URL field injection
+we have the URL : ``` ```
+so I tried injecting diffrent values with the {{7*7}} payload and in the end found out that I can get the payload to work on the rank field
+<img width="1837" height="610" alt="image" src="https://github.com/user-attachments/assets/bdba993b-9abd-4f44-8444-6f25b52c3971" />
 
 

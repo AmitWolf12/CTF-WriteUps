@@ -220,7 +220,7 @@ I found more fields after some exploring:
 Now we repeat everything we did to the 'edit' options, just to the 'update profile' option
 
 
-# 8) SSTI - RCE
+# 8) SSTI - RCE - Solution 1
 Because we are trying to get root access then we almost always are talking about RCE + SSTI
 
 So lets try:
@@ -272,8 +272,10 @@ payload: ```{{['cat /flags/5d8af1dc14503c7e4bdc8e51a3469f48.txt','']|sort('passt
 
 and then we get the flag: ```THM{5735172b6c147f4dd649872f73e0fdea}```
 
-
-
 But I still want to use reverse shell so lets try again!
+
+# 9) Reverse Shell
+
+
 
 

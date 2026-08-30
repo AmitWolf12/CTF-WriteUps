@@ -1,4 +1,4 @@
-
+<img width="1067" height="268" alt="image" src="https://github.com/user-attachments/assets/048cb394-795d-4110-951c-8ee90346750b" />
 
 # 1) First we understand the UI 
 <img width="491" height="386" alt="image" src="https://github.com/user-attachments/assets/f4f86a23-af69-4e04-9ffe-cc94aef1285f" />
@@ -45,6 +45,37 @@ $_GET['id'] = addslashes($_GET['id']);
     if(preg_match("/admin|select|limit|pw|=|<|>/i",$_GET['pw'])) exit();
 ```
 
+###### addslashes
+<img width="999" height="511" alt="image" src="https://github.com/user-attachments/assets/3fd18694-97c6-46f1-b26f-8c8dbaa182de" />
+Function explanation: 
+The function searched for four charecters:
+ - '
+ - "
+ - NULL
+ - \
+
+If the function sees anyone of these chars it adds a \ before it(argo the name addslashes comes from the adding of slashes) 
+
+We found a vulnerability! 
+<img width="1002" height="519" alt="image" src="https://github.com/user-attachments/assets/dc040742-b195-478d-b621-5580e4cbb429" />
+Explanation: 
+can be found here: https://www.youtube.com/watch?v=_ay4RyGzduw&t=165s
+
+###### mb_convert_encoding
+<img width="1041" height="123" alt="image" src="https://github.com/user-attachments/assets/711768de-6ba8-469e-8a50-ed7f0e9d93b7" />
+
+perametrs:
+<img width="1067" height="268" alt="image" src="https://github.com/user-attachments/assets/42dbddd0-8241-4988-811a-9172a08713c9" />
+
+Explanation: 
+The mb_convert_encoding function gets a string and returns a string from a diffrencer char encoding that is based on the given string.
+
+###### preg_match
+<img width="1067" height="268" alt="image" src="https://github.com/user-attachments/assets/a5eb8621-9ace-4e0e-a205-119bca84bb68" />
+Explanation: 
+Basicly what it does is gets the pattern and a string, and checks if the patters is shown in the string.
 
 
-   
+
+
+

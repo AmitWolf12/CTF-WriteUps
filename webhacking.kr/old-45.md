@@ -76,6 +76,44 @@ Explanation:
 Basicly what it does is gets the pattern and a string, and checks if the patters is shown in the string.
 
 
+So from the given code: 
+``` if(preg_match("/admin|select|limit|pw|=|<|>/i",$_GET['id'])) exit(); ```
+If we enter anyone of these chars then we get an ```exit()``` function.
+
+
+
+# Test: 
+<img width="1081" height="424" alt="image" src="https://github.com/user-attachments/assets/4cd7c966-1277-46aa-b874-06c16f861d4c" />
+
+Working!, we didnt hit a "Wrong" message or anything like that.
+
+Lets work! 
+
+# 4) Bypassing 
+First we need id='admin' 
+So we need to build the name 'admin' inside the code 
+we cant do ```'ad' || 'min' ``` because the will result in => ``` \'ad\' || '\min'\``` witch is not good at all.
+
+
+
+After more reaserch I found that the function addslashes() is vuln for multy-btye input 
+Meaning that if I add a multipyte char, the addslasges add a slash to that char but because its a multibyte the SQL will read it all as a special char and not even notice the added \ (brilliant btw)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

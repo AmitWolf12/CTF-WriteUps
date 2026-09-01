@@ -1,4 +1,4 @@
-# Given the backend and the frontend 
+<img width="1612" height="60" alt="image" src="https://github.com/user-attachments/assets/9f971992-5e19-4f96-acc9-5821d1cbdef2" /># Given the backend and the frontend 
 
 #### Lets check out the front end.
 I loged in using ```password: user``````username: user```
@@ -55,7 +55,14 @@ But the book dosnt load for some reason
 
 As you can see it thinks that im not Admin, but it lets me go in to the admin pannel, so there is either a bug in the system of the Admin itself or i need to search more.
 
+BookShelfConfig.java
+<img width="880" height="926" alt="image" src="https://github.com/user-attachments/assets/e1290413-7623-4fc3-86f3-8637f40108e3" />
 
+So for a admin accout we need:  ```role:"Admin",email:"admin"```
+And the userID must be 2, because we can see that the user 'user' is created before user 'admin', and 'user' had id=1, so 1+1=2
+<img width="880" height="926" alt="image" src="https://github.com/user-attachments/assets/57d7023a-e40b-40df-a9bc-3b4c2b55bcb9" />
+<img width="1612" height="60" alt="image" src="https://github.com/user-attachments/assets/2e5abdfc-5fd5-40ce-bc98-0ebb13b08504" />
+<img width="1591" height="327" alt="image" src="https://github.com/user-attachments/assets/76fbfdc3-1062-4c82-8081-773d33923301" />
 
 
 

@@ -65,7 +65,7 @@ And the userID must be 2, because we can see that the user 'user' is created bef
 <img width="1591" height="327" alt="image" src="https://github.com/user-attachments/assets/76fbfdc3-1062-4c82-8081-773d33923301" />
 
 
-
+flag: ```picoCTF{w34k_jwt_n0t_g00d_d7c2e335}```
 
 
 
